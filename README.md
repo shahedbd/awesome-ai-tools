@@ -601,6 +601,7 @@ MCP is an open standard by Anthropic for connecting AI models to external data s
 - [Looka](https://looka.com) — AI logo and complete brand identity generator.
 - [Brandmark](https://brandmark.io) — AI-based logo design with brand kit generation.
 - [Napkin](https://napkin.ai) — Turn text into visual diagrams and infographics instantly. `#free`
+- [Nor Canvas](https://norcanvas.com/) — Hosted infinite-canvas workbench for generating and combining AI images, text, and short videos, for creators who want a single canvas instead of separate generators.
 
 ### 3D Generation
 
