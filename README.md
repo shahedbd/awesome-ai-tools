@@ -249,6 +249,7 @@ Consumer-facing AI assistants for everyday tasks, research, and conversation.
 - [Gist AI](https://www.gistai.tech) — Summarize websites, YouTube videos, and PDFs with ChatGPT. `#free`
 - [ChatPDF](https://www.chatpdf.com) — Upload any PDF and ask questions about its content. `#free`
 - [SciSpace](https://typeset.io) — AI chat for scientific papers with explanations of math, tables, and figures. `#free`
+- [PdfWord](https://pdfwordtools.pages.dev) — Free browser-based PDF toolkit with 61 tools for merging, splitting, converting, and editing PDFs, including 22 AI tools. `#free`
 
 ### Email Writing
 
