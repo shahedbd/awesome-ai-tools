@@ -662,6 +662,7 @@ MCP is an open standard by Anthropic for connecting AI models to external data s
 - [IrisAgent](https://irisagent.com) — AI support agent for Zendesk, Salesforce, Intercom, and Freshworks across chat, email, voice, and SMS.
 - [Manychat](https://manychat.com) — Conversational marketing and automation platform for Instagram DMs, WhatsApp, Facebook Messenger, and SMS. Uses AI to automate lead capture, customer replies, and sales funnels at scale. Widely adopted by e-commerce and creator businesses. `#free`
 - [Instant Reply](https://www.instantreply.co/) — AI inbox for Instagram, Messenger, and WhatsApp DMs that answers routine questions from approved business details and hands complex conversations to a human. `#free`
+- * [FeedLog](https://feedlog.ai) — AI customer support platform for SaaS teams, combining an in-app AI agent, shared team inbox, and structured customer feedback. `#opensource` `#selfhost`
 
 ---
 
