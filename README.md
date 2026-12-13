@@ -604,6 +604,7 @@ MCP is an open standard, created by Anthropic, for connecting AI models to exter
 - [mcp-use](https://github.com/mcp-use/mcp-use) — Connect any LLM to MCP servers. `#opensource`
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) — MCP server, API, and SDKs for X/Twitter data workflows. `#opensource` `#api`
 - [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) — Remote MCP server that checks npm packages for vulnerabilities, malware, and typosquats before an agent installs them. `#free` `#api`
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Shared MCP coordination rooms and agent network uniting Claude Code, Codex, Cursor, Gemini, Antigravity, and Hermes with channels, DMs, DAG OKR tasks, and voting. `#opensource` `#free` `#selfhost`
 
 ### Agent Protocols & Standards
 
