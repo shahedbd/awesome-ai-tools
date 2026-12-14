@@ -604,6 +604,7 @@ MCP is an open standard, created by Anthropic, for connecting AI models to exter
 - [mcp-use](https://github.com/mcp-use/mcp-use) — Connect any LLM to MCP servers. `#opensource`
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) — MCP server, API, and SDKs for X/Twitter data workflows. `#opensource` `#api`
 - [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) — Remote MCP server that checks npm packages for vulnerabilities, malware, and typosquats before an agent installs them. `#free` `#api`
+- [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) — Zero-dependency MIT MCP server over stdio that lets an agent read public Solana data for any token: price, market cap, liquidity, mint and freeze authority, the RugCheck risk score, and plain-English explanations of 50 Solana errors, read-only with no API key and no wallet. `#opensource` `#free`
 
 ### Agent Protocols & Standards
 
