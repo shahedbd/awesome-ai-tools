@@ -389,6 +389,7 @@ Consumer-facing AI assistants for everyday tasks, research, and conversation.
 - [InVideo AI](https://invideo.io) — Turn scripts into polished videos with AI voiceovers and stock footage. `#free`
 - [Captions](https://captions.ai) — AI video creator with auto-captions, eye-contact correction, and translation.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — Local-first CLI and MCP toolkit for agent-driven video production with editable `plan.json` timelines. `#opensource` `#free`
+- [Vidmoat](https://vidmoat.com) — Hosted AI video editor whose agent, Otto, edits your footage from a plain-language brief on a real, editable timeline (captions, colour, music, voiceover, AI shots) for creators who want to keep the final cut. `#free` `#api`
 
 ### AI Avatars & Presenters
 
