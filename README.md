@@ -633,6 +633,7 @@ Emerging open standards that let agents interoperate.
 - [Sourcely](https://sourcely.net) — AI academic citation finder. `#free`
 - [MemFree](https://memfree.me) — Open-source hybrid AI search for the web, bookmarks, and docs. `#opensource` `#free`
 - [JournalCompass](https://journalcompass.com) — Bilingual search across 43K+ SCI/SSCI journals with quartiles, impact factors, and AI journal matching. `#free`
+- [EliteAI.tools](https://eliteai.tools) — Curated AI tools directory with semantic search across its catalog, organized by tag, category and profession.
 
 > *See also: NotebookLM in [Summarization & Document AI](#summarization--document-ai).*
 
