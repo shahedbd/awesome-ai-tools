@@ -735,6 +735,7 @@ Emerging open standards that let agents interoperate.
 - [Semrush AI](https://semrush.com) — AI SEO, AI-search visibility tracking, and competitive research.
 - [MarketMuse](https://marketmuse.com) — AI content strategy and topic authority.
 - [NotFair](https://github.com/nowork-studio/NotFair) — Open-source Claude Code skills for SEO, Google Ads, and Meta Ads, connected to live data via Ads, Search Console, and GA4 MCPs. `#opensource`
+- [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) — Free no-signup checker for 22 AI search and training crawlers in robots.txt and llms.txt, paired with an MIT Python CLI and 6-engine AI brand visibility diagnostics. `#free`
 
 ### Social Media
 
