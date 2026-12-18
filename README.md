@@ -783,6 +783,7 @@ Emerging open standards that let agents interoperate.
 - [Doximity GPT](https://doximity.com) — AI for physicians: notes, letters, and research. `#free`
 - [Viz.ai](https://viz.ai) — AI care coordination for stroke and cardiovascular disease.
 - [Ada Health](https://ada.com) — AI symptom checker. `#free`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Free 15-language medical directory with 5 Agent Skills, a zero-auth Remote MCP server, and 16 clinical & WHO Asia-Pacific calculators. `#free` `#api`
 
 > ⚠️ *Consumer health tools are not a substitute for professional medical advice.*
 
