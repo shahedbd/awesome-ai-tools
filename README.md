@@ -864,6 +864,7 @@ Emerging open standards that let agents interoperate.
 - [PromptBase](https://promptbase.com) — Marketplace for buying and selling prompts.
 - [FlowGPT](https://flowgpt.com) — Community for sharing prompts. `#free`
 - [PicGens](https://www.picgens.com) — Gallery of AI image prompts with results, models, and creator sources. `#free`
+- [AI Prompt Generator by Everyday Tools](https://everydaytoolz.com/ai-prompt-generator) — Builds structured, ready-to-paste prompts for chat and image models from templates and frameworks (CO-STAR, RISEN, RTF). `#free`
 
 > *See also: Promptfoo in [Evaluation & Testing](#evaluation--testing), LangSmith and Langfuse in [LLMOps](#llmops--observability).*
 
