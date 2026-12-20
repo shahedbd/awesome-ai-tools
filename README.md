@@ -647,6 +647,7 @@ Emerging open standards that let agents interoperate.
 - [Mem](https://mem.ai) — AI workspace that organizes notes by context.
 - [Reflect](https://reflect.app) — AI note-taking with networked thought connections.
 - [Screenpipe](https://screenpipe.com/) — Searchable local screen and audio history with API and MCP access for AI assistants. Source-available under a commercial license. `#api`
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 - [ReadGZH](https://readgzh.site) — Turns WeChat Official Account article URLs into pages AIs can read, with API/MCP. `#free` `#api`
 
 > *See also: Recall in [Summarization & Document AI](#summarization--document-ai).*
