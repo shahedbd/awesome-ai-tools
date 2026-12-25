@@ -520,6 +520,7 @@ Consumer-facing AI assistants for everyday tasks, research, and conversation.
 | [Perplexity API](https://docs.perplexity.ai) | Sonar models | Web-grounded, real-time responses |
 | [AI/ML API](https://aimlapi.com) | 100+ models | Unified API for many models `#free` |
 | [CoderPlan](https://coderplan.ai) | Claude, GPT, Gemini, DeepSeek | OpenAI-compatible gateway for AI coding tools `#free` |
+| [MartLLM](https://martllm.com/llm-api-pricing) | Image, video, music and speech models, plus chat | OpenAI- and Anthropic-compatible gateway for media generation, with a per-call price ceiling quoted before the call |
 
 ### Vector Databases
 
