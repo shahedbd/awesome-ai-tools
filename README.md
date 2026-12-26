@@ -675,6 +675,7 @@ Emerging open standards that let agents interoperate.
 - [ClickUp AI](https://clickup.com/ai) — AI writing, agents, and automation in ClickUp. `#free`
 - [Asana AI](https://asana.com/ai) — AI project management with AI Studio workflows.
 - [Taskade](https://taskade.com) — Task management with autonomous agents. `#free`
+- [WhoaWant AI Stack Cost Calculator](https://whoawant.com/en/tools/ai-stack-cost/) — Free calculator for your monthly and yearly AI tool stack cost and its share of revenue. `#free`
 - [Orkas](https://github.com/Orkas-AI/Orkas) — Open-source, local-first desktop AI workforce coordinated through one chat. `#opensource`
 
 ### Presentation & Slides
