@@ -50,6 +50,7 @@ Unlike generic AI directories, every entry here is:
 | New section: **Agent Protocols** (MCP, A2A, AGENTS.md) | Developer Infrastructure |
 | Benchmarks refreshed — saturated tests replaced; dead Papers with Code links removed | Benchmarks |
 | ~20 duplicate entries consolidated; stale tools removed (see [log](#️-removed--renamed)) | Maintenance |
+| [Alook](https://alook.ai/chatgpt-group-chat) | Team Chat & Agents |
 
 ---
 
