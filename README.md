@@ -213,6 +213,7 @@ Consumer-facing AI assistants for everyday tasks, research, and conversation.
 - [Character.AI](https://character.ai) — Create and chat with custom AI personas. Popular for entertainment and roleplay. `#free`
 - [Auferet](https://auferet.com) — AI game master for solo text adventures and tabletop RPGs that remembers your story and reads your own uploaded lore. `#free`
 - [Pi](https://pi.ai) — Inflection AI's empathetic conversational assistant. `#free`
+- [Seb AI](https://sebaioffical.lovable.app) — Free AI chat with no sign-up needed, offering free S1 Mini, S1, S1 Pro, S2, Coder and S3 models with unlimited free-model messages. `#free`
 
 ---
 
