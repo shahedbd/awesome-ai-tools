@@ -389,6 +389,7 @@ Consumer-facing AI assistants for everyday tasks, research, and conversation.
 - [InVideo AI](https://invideo.io) — Turn scripts into polished videos with AI voiceovers and stock footage. `#free`
 - [Captions](https://captions.ai) — AI video creator with auto-captions, eye-contact correction, and translation.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — Local-first CLI and MCP toolkit for agent-driven video production with editable `plan.json` timelines. `#opensource` `#free`
+- [VidTidy](https://vidtidy.cn/tools/subtitle-remover) — AI hard-subtitle/watermark cleanup and HD restoration for your own or licensed videos; 14 tools with API and remote MCP. Freemium, 50 signup credits.
 
 ### AI Avatars & Presenters
 
